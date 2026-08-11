@@ -1,0 +1,14 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: nginx-web
+  labels:
+    # এই label-টাই kube-prometheus-stack-এর Prometheus-কে ServiceMonitor খুঁজে পেতে দেয়
+    release: monitoring
+spec:
+  selector:
+    matchLabels:
+      app: nginx-web
+  endpoints:
+    - port: metrics
+      interval: 15s

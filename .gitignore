@@ -1,0 +1,23 @@
+# Kubernetes / minikube local state
+.minikube/
+kubeconfig
+*.kubeconfig
+
+# Secrets — কখনো commit করবে না
+*secret*.yaml
+*.pem
+*.key
+
+# Helm
+charts/
+*.tgz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+tmp/
